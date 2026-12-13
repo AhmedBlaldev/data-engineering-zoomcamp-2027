@@ -222,9 +222,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Ignore large data files and local databases
 *.csv
 *.parquet
 *.db
 *.duckdb
 *.duckdb.wal
 .env
+.venv/
